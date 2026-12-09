@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  アプリの「許可証」。
+  app-sandbox = true で、Mac がこのアプリを箱（サンドボックス）に閉じ込める。
+  ネット通信やファイル読み書きの許可は1つも書いていないので、
+  このアプリは通信もファイルアクセスも OS によって禁止される。
+-->
+<plist version="1.0"><dict>
+  <key>com.apple.security.app-sandbox</key><true/>
+</dict></plist>
